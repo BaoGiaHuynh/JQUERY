@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Máy tính đơn giản</title>
+  <link rel="stylesheet" href="Styles/style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <input type="number" id="num1" value="12">
+  <button class="op" data-op="+">+</button>
+  <button class="op" data-op="-">-</button>
+  <button class="op" data-op="*">x</button>
+  <button class="op" data-op="/">/</button>
+  <button class="op" data-op="^">^</button>
+  <input type="number" id="num2" value="14">
+  <span>=</span>
+  <input type="text" id="result" readonly>
+
+  <script>
+    $(document).ready(function() {
+      $(".op").click(function() {
+        const num1 = parseFloat($("#num1").val());
+        const num2 = parseFloat($("#num2").val());
+        const op = $(this).data("op");
+        let result = 0;
+        switch (op) {
+          case "+": result = num1 + num2; break;
+          case "-": result = num1 - num2; break;
+          case "*": result = num1 * num2; break;
+          case "/": result = num1 / num2; break;
+          case "^": result = Math.pow(num1, num2); break;
+        }
+        $("#result").val(result);
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+body {
+  margin: 30px;
+  font-family: Arial, sans-serif;
+}
+
+input[type="number"], input[type="text"] {
+  width: 60px;
+  padding: 5px;
+  text-align: center;
+}
+
+button {
+  padding: 5px 10px;
+  margin: 0 2px;
+  cursor: pointer;
+}
